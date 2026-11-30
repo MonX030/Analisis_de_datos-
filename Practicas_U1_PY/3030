@@ -31,3 +31,12 @@ class ListaDoble:
             elementos.append(str(actual.dato))
             actual = actual.sig
         print(" <-> ".join(elementos))
+
+
+# Uso de la lista Doble
+lista = ListaDoble()
+lista.agregar(10)
+lista.agregar(20)
+lista.agregar(30)
+
+lista.mostrar()
